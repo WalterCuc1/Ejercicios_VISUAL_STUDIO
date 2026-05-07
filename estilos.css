@@ -1,0 +1,44 @@
+header{
+    background: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzaT3l45rPNcZiXxjtGcnxAi8IZGPdMCs6oA&s);
+    background-repeat: no-repeat;
+    background-size: 120px;
+    background-position: left center;
+    padding-right: 35px;
+}
+
+.container{
+    background-color: rgba(252, 109, 0, 0.488);
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#Formulario label{
+    color:rgba(0, 0, 0, 0.985);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+#Formulario input[type="text"],input[type="email"],input[type="password"]{
+    background-color: rgba(109, 109, 109, 0.523);
+}
+
+#Formulario input[type="submit"]{
+    background-color: rgba(109, 109, 109, 0.523);
+    font-family: 'Franklin Gothic Medium'z, 'Arial Narrow', Arial, sans-serif;
+    font-size: 20px;
+    border-radius: 10px;
+}
+
+footer{
+    color:rgba(0, 250, 154, 0.375);
+    font-family: 'Times New Roman', Times, serif; 
+    background-color: blue;
+    margin-top:auto;
+    width: 100%;
+    display: block;
+}
+
+
